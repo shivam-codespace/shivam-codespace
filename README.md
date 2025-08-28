@@ -12,13 +12,13 @@ My focus is on **bridging development and operations**, ensuring smooth deployme
 
 ### 💻 Programming & Frameworks  
 - Java | Spring Boot | Hibernate | JSP/Servlets | REST APIs  
-- JavaScript | React.js | Node.js | Express.js  
-- SQL | MySQL | PostgreSQL | MongoDB  
+- React.js 
+- SQL | MySQL | MongoDB  
 
 ### ⚙️ DevOps & Cloud  
 - Docker | Kubernetes | Helm | Ansible | Terraform  
 - Jenkins | GitHub Actions | Maven | CI/CD Pipelines  
-- AWS | Azure | GCP | Linux | Nginx | Apache  
+- AWS | Linux | Nginx | Apache  
 
 ### 📊 Monitoring & Logging  
 - Prometheus | Grafana | ELK Stack  
