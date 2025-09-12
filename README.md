@@ -36,7 +36,7 @@
   
 <p align="left">
   <img src="https://readme-typing-svg.demolab.com?font=VT323&pause=14000&color=00FF80&size=30&width=500&lines=%3E+who_am_i" />
-  <img src="https://readme-typing-svg.demolab.com?font=VT323&pause=1000&color=00FF80&size=30&width=500&lines=MCA+Student+%3B+Self-Taught+Developer%3B+Mobile+App+Enthusiast%3B+Fast+Learner%3B+Explorer+of+Code+%26+Tech" />
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&pause=1000&color=00FF80&size=30&width=500&lines=MCA+Student+%3B+Java Backend Developer + DevOps +%3B+Java Full Stack Developer + DevOps Engineer + %3B+Quick+Learner%3B+Explorer+of+Code+%26+Tech" />
 </p>
 
 <p align="left">
@@ -67,10 +67,10 @@
 
 <br>
 
-<!-- Activity Heatmap -->
+<!-- Activity Heatmap 
 <p align="left">
   <img src="https://readme-typing-svg.demolab.com?font=VT323&pause=10000&color=00FF80&size=30&width=300&lines=%3E+heat_map" />
-</p>
+</p>-->
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=shivam-codespace&bg_color=000000&color=00FF80&line=00FF80&point=00FF80&area=true&hide_border=true" />
