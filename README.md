@@ -1,110 +1,104 @@
-<!-- MATRIX STYLE GITHUB README -->
+<!-- Matrix GitHub Portfolio -->
 <div align="center">
 
-<!-- Hello World -->
+<!-- Hello World Title -->
 <img src="https://readme-typing-svg.demolab.com?font=VT323&pause=30000&center=true&color=00FF80&size=45&width=700&lines=%3E+hello,+world!" />
+
+<!-- Social Buttons Centered -->
+<p align="center">
+  <a href="https://github.com/shivam-codespace?tab=repositories" target="_blank">
+    <img src="https://img.shields.io/badge/Repositories-000000?style=flat&logo=github&logoColor=00FF80" alt="GitHub" style="vertical-align:middle;"/>
+  </a>
+  <a href="www.linkedin.com/in/shivam-sharma-7b2649321" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-000000?style=flat&logo=linkedin&logoColor=00FF80" alt="LinkedIn" style="vertical-align:middle;"/>
+  </a>
+  <a href="https://www.youtube.com/@onesecond869" target="_blank">
+    <img src="https://img.shields.io/badge/YouTube-000000?style=flat&logo=youtube&logoColor=00FF80" alt="YouTube" style="vertical-align:middle;"/>
+  </a>
+  <a href="mailto:www.sharma.117@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-000000?style=flat&logo=gmail&logoColor=00FF80" alt="Gmail" style="vertical-align:middle;"/>
+  </a>
+</p>
 
 </div>
 
----
+<!-- Split into two columns using HTML table -->
+<table width="100%">
+<tr>
 
-## 👋 Hi, I'm Shivam Sharma  
-
-💻 **Full-Stack Java Developer | DevOps Engineer | Cloud Enthusiast**  
-
-I’m a developer with expertise in **Java, Spring Boot, microservices, Hibernate, React, and DevOps practices**.  
-I love building scalable web applications and automating infrastructure with **Kubernetes, Docker, Jenkins, Ansible, and Terraform**.  
-My focus is on bridging development and operations, ensuring smooth deployments and highly available systems.  
-
----
-
-## 🛠️ Tech Stack & Tools  
-
-### 💻 Programming & Frameworks  
-- Java | Spring Boot | Hibernate | JSP/Servlets | REST APIs  
-- React.js  
-- SQL | MySQL | MongoDB  
-
-### ⚙️ DevOps & Cloud  
-- Docker | Kubernetes | Helm | Ansible | Terraform  
-- Jenkins | GitHub Actions | Maven | CI/CD Pipelines  
-- AWS | Linux | Nginx | Apache  
-
-### 📊 Monitoring & Logging  
-- Prometheus | Grafana | ELK Stack  
-
-### 🔧 Others  
-- Git & GitHub | Agile | Microservices | API Gateway  
-
----
-
-## 🚀 Featured Projects  
-
-📦 **[Hotel Management System](https://github.com/shivam-codespace/Hotel-Management-System)**  
-Java + Spring Boot + MySQL based booking platform with admin portal, deployed using Maven + WAR.  
-
-🌍 **[E-commerce Web App](https://github.com/shivam-codespace/Ecommerce-App)**  
-Full-stack app (React + Spring Boot + Razorpay) with secure payments & Dockerized backend.  
-
-⚡ **[Kubernetes YAML Collection](https://github.com/shivam-codespace/Kubernetes-YAMLs)**  
-Collection of manifests for Deployments, StatefulSets, ConfigMaps, Services & Ingress.  
-
-☁️ **[Terraform Modules for AWS](https://github.com/shivam-codespace/Terraform-AWS-Modules)**  
-Infrastructure as Code for provisioning EC2, S3, VPC & IAM resources.  
-
-🐳 **[Java Microservices with Docker & Kubernetes](https://github.com/shivam-codespace/Java-Microservices-K8s)**  
-Scalable microservices deployed on Kubernetes clusters with service discovery & load balancing.  
-
----
-
-## 🔭 What I’m Currently Working On  
-- Designing **Java microservices** with Spring Boot & Kubernetes  
-- Building **Terraform modules** for AWS infrastructure  
-- Creating **CI/CD pipelines** with Jenkins & GitHub Actions  
-- Exploring **GitOps** with ArgoCD & FluxCD  
-
----
-
-## 📊 GitHub Stats  
+<!-- Left: Terminal Identity -->
+<td width="50%" valign="top" align="center">
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shivam-codespace&show_icons=true&theme=chartreuse-dark&hide_border=true" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivam-codespace&layout=compact&theme=chartreuse-dark&hide_border=true" height="150"/>
+  <p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&pause=13000&color=00FF80&size=30&width=500&lines=%3E+identity" />
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&pause=3000&color=00FF80&size=30&width=500&lines=Aditya+Yadav" />
+  </p>
+  
+  <p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&pause=14000&color=00FF80&size=30&width=500&lines=%3E+who_am_i" />
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&pause=1000&color=00FF80&size=30&width=500&lines=Electrical+Engineer+%3B+Builder+%3B+Self-Taught+Programmer%3B+Curiosity+%3E+Currency%3B+Old+%2B+New+Tech+Explorer%3B+Code+is+Peace" />
+  </p>
+
+   <p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&pause=15000&color=00FF80&size=30&width=500&lines=%3E+const_learning" />
+  
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&pause=250&color=00FF80&size=30&width=500&lines=True+%E2%96%8D" />
+  </p>
+
+
+<!-- GitHub Stats -->
+<p align="left">
+  
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&pause=10000&color=00FF80&size=30&width=300&lines=%3E+stats" />
+  
+  <img src="https://github-readme-stats.vercel.app/api?username=aypy01&show_icons=true&hide=prs,issues,contribs&title_color=00FF80&text_color=00FF80&icon_color=00FF80&bg_color=00000000&hide_border=true" />
+</p>
+</p>
+</td>
+
+<!-- Right: Latest Video -->
+<td width="50%%" valign="top" align="center">
+
+<p align="left">
+  
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&pause=30000&color=00FF80&size=30&width=300&lines=%3E+latest_video" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shivam-codespace&theme=chartreuse-dark&hide_border=true" height="150"/>
+  <a href="https://youtu.be/nTTiZJL9XDk" target="_blank">
+    <img src="https://img.youtube.com/vi/nTTiZJL9XDk/maxresdefault.jpg" alt="Latest Video" width="400" height="200" />
+  </a>
+</p>
+  
+
+<br>
+<!--  Activity Heatmap -->
+
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&pause=10000&color=00FF80&size=30&width=300&lines=%3E+heat_map" />
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aypy01&bg_color=000000&color=00FF80&line=00FF80&point=00FF80&area=true&hide_border=true" />
 </p>
 
----
 
-## 🏆 Achievements & Highlights  
-- ✅ Built **end-to-end CI/CD pipelines** deploying Java apps on Kubernetes  
-- ✅ Automated infrastructure with **Terraform + Ansible**  
-- ✅ Hands-on with **Spring Boot microservices & cloud-native apps**  
-- ✅ Experienced in scaling applications on **AWS EC2 & EKS**  
 
----
+</td>
 
-## 🛡️ Badges  
-![Java](https://img.shields.io/badge/Java-000000?style=flat&logo=java&logoColor=00FF80)  
-![Spring Boot](https://img.shields.io/badge/SpringBoot-000000?style=flat&logo=springboot&logoColor=00FF80)  
-![React](https://img.shields.io/badge/React-000000?style=flat&logo=react&logoColor=00FF80)  
-![Docker](https://img.shields.io/badge/Docker-000000?style=flat&logo=docker&logoColor=00FF80)  
-![Kubernetes](https://img.shields.io/badge/Kubernetes-000000?style=flat&logo=kubernetes&logoColor=00FF80)  
-![Terraform](https://img.shields.io/badge/Terraform-000000?style=flat&logo=terraform&logoColor=00FF80)  
-![AWS](https://img.shields.io/badge/AWS-000000?style=flat&logo=amazonaws&logoColor=00FF80)  
-![Jenkins](https://img.shields.io/badge/Jenkins-000000?style=flat&logo=jenkins&logoColor=00FF80)  
+</tr>
+</table>
 
----
 
-## 🤝 Connect With Me  
+<!-- Separate full-width table for contribution_tetris -->
+<table width="100%">
+  <tr>
+    <td align="center">    
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&pause=10000&center=true&color=00FF80&size=30&width=700&lines=%3E+contribution_tetris" />
+  <img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake-dark.svg" /> 
+  </tr>
+</table>
 
-🌐 Portfolio: [portfolioshivamsharma.netlify.app](https://portfolioshivamsharma.netlify.app/)  
-💼 LinkedIn: [Shivam Sharma](https://www.linkedin.com/in/shivam-sharma-7b2649321)  
-🐦 Twitter: [@shivamshar35396](https://twitter.com/shivamshar35396)  
-📧 Email: [sharma.117@gmail.com](mailto:www.sharma.117@gmail.com)  
 
----
 
-⭐️ From [shivam-codespace](https://github.com/shivam-codespace)  
+
