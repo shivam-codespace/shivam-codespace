@@ -94,7 +94,7 @@ Scalable microservices deployed on Kubernetes clusters with service discovery & 
 
 🌐 Portfolio: [portfolioshivamsharma.netlify.app](https://portfolioshivamsharma.netlify.app/)  
 💼 LinkedIn: [Shivam Sharma](https://www.linkedin.com/in/shivam-sharma-7b2649321)  
-🐦 Twitter: [@shivamshar35396](https://twitter.com/shivamshar35396)  
+🐦 Twitter: [@dev_shiv_am](https://twitter.com/dev_shiv_am)  
 📧 Email: [sharma.117@gmail.com](mailto:sharma.117@gmail.com)  
 
 ---
